@@ -1,4 +1,5 @@
 Welcome to the cs-refresh wiki!
 
 Links of interest
-[Algorithms](https://www.topcoder.com/community/data-science/data-science-tutorials/the-importance-of-algorithms/)
+* [Algorithms](https://www.topcoder.com/community/data-science/data-science-tutorials/the-importance-of-algorithms/)
+* [Cathy's visualizations](http://cathyatseneca.github.io/DSAnim/)

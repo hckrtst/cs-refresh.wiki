@@ -4,3 +4,4 @@ Links of interest
 * [Algorithms](https://www.topcoder.com/community/data-science/data-science-tutorials/the-importance-of-algorithms/)
 * [Cathy's visualizations](http://cathyatseneca.github.io/DSAnim/)
 * [Go get that goog job](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Heapsort, quicksort and entropy](http://users.aims.ac.za/~mackay/sorting/sorting.html)

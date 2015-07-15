@@ -5,3 +5,4 @@ Links of interest
 * [Cathy's visualizations](http://cathyatseneca.github.io/DSAnim/)
 * [Go get that goog job](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
 * [Heapsort, quicksort and entropy](http://users.aims.ac.za/~mackay/sorting/sorting.html)
+* [Explanation of divide by base method](http://math.stackexchange.com/questions/86207/converting-decimalbase-10-numbers-to-binary-by-repeatedly-dividing-by-2)

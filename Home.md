@@ -7,3 +7,4 @@ Links of interest
 * [Heapsort, quicksort and entropy](http://users.aims.ac.za/~mackay/sorting/sorting.html)
 * [Explanation of divide by base method](http://math.stackexchange.com/questions/86207/converting-decimalbase-10-numbers-to-binary-by-repeatedly-dividing-by-2)
 * [Computational thinking at google](https://www.google.com/edu/resources/programs/exploring-computational-thinking/index.html#!ct-overview)
+* [google style guide](https://github.com/google/styleguide)

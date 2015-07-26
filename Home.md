@@ -1,6 +1,6 @@
-Welcome to the cs-refresh wiki!
+#Welcome to the cs-refresh wiki!
 
-Links of interest
+##General links of interest
 * [Algorithms](https://www.topcoder.com/community/data-science/data-science-tutorials/the-importance-of-algorithms/)
 * [Cathy's visualizations](http://cathyatseneca.github.io/DSAnim/)
 * [Go get that goog job](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
@@ -8,3 +8,6 @@ Links of interest
 * [Explanation of divide by base method](http://math.stackexchange.com/questions/86207/converting-decimalbase-10-numbers-to-binary-by-repeatedly-dividing-by-2)
 * [Computational thinking at google](https://www.google.com/edu/resources/programs/exploring-computational-thinking/index.html#!ct-overview)
 * [google style guide](https://github.com/google/styleguide)
+
+##Java
+* [Difference between Comparator and Comparable](http://www.codeproject.com/Articles/566609/Difference-between-Comparator-and-Comparable-in-Ja)

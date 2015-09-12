@@ -16,3 +16,5 @@
 ##Learn By Doing
 * http://www.buildyourownlisp.com/contents
 
+##Best practices
+* [Android design patterns](http://www.androiddesignpatterns.com/)

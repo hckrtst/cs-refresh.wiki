@@ -18,3 +18,6 @@
 
 ##Best practices
 * [Android design patterns](http://www.androiddesignpatterns.com/)
+
+##Awesome projects to hack on
+* [i3 window manager](http://i3wm.org/docs/hacking-howto.html)

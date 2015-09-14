@@ -22,3 +22,4 @@
 
 ##Awesome projects to hack on
 * [i3 window manager](http://i3wm.org/docs/hacking-howto.html)
+* [Curses for Java](https://code.google.com/p/lanterna/wiki/DevelopmentGuide)

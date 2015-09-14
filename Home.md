@@ -13,6 +13,7 @@
 ##Java
 * [Difference between Comparator and Comparable](http://www.codeproject.com/Articles/566609/Difference-between-Comparator-and-Comparable-in-Ja)
 * [How to run external processes from Java](http://alvinalexander.com/java/java-exec-processbuilder-process-1)
+* [Greate jgit examples](https://github.com/centic9/jgit-cookbook)
 
 ##Learn By Doing
 * http://www.buildyourownlisp.com/contents

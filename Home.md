@@ -9,6 +9,7 @@
 * [Computational thinking at google](https://www.google.com/edu/resources/programs/exploring-computational-thinking/index.html#!ct-overview)
 * [google style guide](https://github.com/google/styleguide)
 * [Problems and solution approaches](http://karmaandcoding.blogspot.com/)
+* [Stay sharp with daily problems](https://www.reddit.com/r/dailyprogrammer/)
 
 ##Java
 * [Difference between Comparator and Comparable](http://www.codeproject.com/Articles/566609/Difference-between-Comparator-and-Comparable-in-Ja)
@@ -24,3 +25,4 @@
 ##Awesome projects to hack on
 * [i3 window manager](http://i3wm.org/docs/hacking-howto.html)
 * [Curses for Java](https://code.google.com/p/lanterna/wiki/DevelopmentGuide)
+

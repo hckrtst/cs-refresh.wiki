@@ -26,3 +26,6 @@
 * [i3 window manager](http://i3wm.org/docs/hacking-howto.html)
 * [Curses for Java](https://code.google.com/p/lanterna/wiki/DevelopmentGuide)
 
+## Places to look for gigs
+* [http://www.pythonjobshq.com/](http://www.pythonjobshq.com/)
+* https://angel.co/

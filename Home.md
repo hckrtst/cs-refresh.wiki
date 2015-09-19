@@ -29,3 +29,6 @@
 ## Places to look for gigs
 * [http://www.pythonjobshq.com/](http://www.pythonjobshq.com/)
 * https://angel.co/
+
+## Advice (add salt to taste)
+* https://learnpython.wordpress.com/2012/05/27/how-not-to-get-a-python-job-a-rant/

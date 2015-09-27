@@ -32,3 +32,4 @@
 
 ## Advice (add salt to taste)
 * https://learnpython.wordpress.com/2012/05/27/how-not-to-get-a-python-job-a-rant/
+* https://medium.com/@rodkey/deploying-a-flask-application-on-aws-a72daba6bb80

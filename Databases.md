@@ -1,4 +1,4 @@
-##General
+#Intro
 * Two main types of databases:
  * Relational
  * Non-relational
@@ -157,3 +157,6 @@ By default, sqlite will allow the last insert. Once the pragma is enabled, we wi
 sqlite> .read ex4.sql
 Error: near line 36: FOREIGN KEY constraint failed
 ```
+###Joins
+* Inner
+* Outer

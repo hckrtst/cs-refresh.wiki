@@ -33,6 +33,10 @@ CREATE TABLE person (
    * Must be unique for that table
 * A foreign key is the primary key from another table
  * This is helpful in establishing a relationship between tables
+ * Foreign keys is not all rainbows though, there are tradeoffs
+
+* Tradeoffs on using foreign keys
+ http://stackoverflow.com/questions/83147/whats-wrong-with-foreign-keys
 
 * We can improve the definition above by explicitly defining primary and foreign keys
 ```sql

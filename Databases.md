@@ -47,3 +47,41 @@ Stats (
 ); 
 ```
 
+
+
+###Examples
+```
+CREATE TABLE person (
+    id INTEGER PRIMARY KEY,
+    first_name TEXT,
+    last_name TEXT,
+    age INTEGER
+);
+
+CREATE TABLE pet (
+    id INTEGER PRIMARY KEY,
+    name TEXT,
+    breed TEXT,
+    age INTEGER,
+    dead INTEGER
+);
+
+create table person_pet (
+    person_id INTEGER,
+    pet_id INTEGER
+);
+
+INSERT INTO person (id, first_name, last_name, age)
+    VALUES (0, "E.", "Codd", 37);
+```
+
+This results in 
+```
+sqlite3 ex2.db
+SQLite version 3.8.10.2 2015-05-20 18:17:19
+Enter ".help" for usage hints.
+sqlite> select * from person
+   ...>
+   ...> ;
+0|E.|Codd|37
+```

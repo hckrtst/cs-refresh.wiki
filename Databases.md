@@ -51,9 +51,7 @@ Stats (
 ); 
 ```
 
-
-
-###Examples
+###Basic Examples
 ```
 CREATE TABLE person (
     id INTEGER PRIMARY KEY,
@@ -157,6 +155,18 @@ By default, sqlite will allow the last insert. Once the pragma is enabled, we wi
 sqlite> .read ex4.sql
 Error: near line 36: FOREIGN KEY constraint failed
 ```
+
+##Data types
+Beware of nuances with data types. For example. this is what sqlite uses:
+
+* NULL. The value is a NULL value.
+* INTEGER. The value is a signed integer, stored in 1, 2, 3, 4, 6, or 8 bytes depending on the magnitude of the value.
+* REAL. The value is a floating point value, stored as an 8-byte IEEE floating point number.
+* TEXT. The value is a text string, stored using the database encoding (UTF-8, UTF-16BE or UTF-16LE).
+* BLOB. The value is a blob of data, stored exactly as it was input.
 ###Joins
 * Inner
+ * 
 * Outer
+
+More details here http://www.codeproject.com/Articles/33052/Visual-Representation-of-SQL-Joins

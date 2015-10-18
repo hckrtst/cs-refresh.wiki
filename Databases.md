@@ -6,7 +6,8 @@
 ##Relational
 * Data stored in tables
 * Uses SQL for access
-* Schema must be defined for data i.e.
+* Each table needs a *schema* which looks something like this
+
 ```sql
 Player (
   name   CHAR(32), 
@@ -18,3 +19,9 @@ Stats (
   year        CHAR(20)
 ); 
 ```
+* Tables tend to have keys
+ * A primary key is the index of the data stored in the tables
+  * Must be unique for that table
+* A foreign key is the primary key from another table
+ * This is helpful in establishing a relationship between tables
+

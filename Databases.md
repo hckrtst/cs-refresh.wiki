@@ -85,3 +85,15 @@ Enter ".help" for usage hints.
 sqlite> select * from person;   
 0|E.|Codd|37
 ```
+
+If try to insert the same key again then what happens?
+```
+INSERT INTO person (id, first_name, last_name, age)
+        VALUES (0, "E.", "Codd", 37);
+```
+This:
+```
+Sankets-Mac-mini:basics sanket$ rm ex2.db
+Sankets-Mac-mini:basics sanket$ sqlite3 ex2.db < ex2.sql
+Error: near line 24: UNIQUE constraint failed: person.id
+```

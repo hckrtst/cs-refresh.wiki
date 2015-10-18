@@ -75,13 +75,13 @@ INSERT INTO person (id, first_name, last_name, age)
     VALUES (0, "E.", "Codd", 37);
 ```
 
-This results in 
+Let's build the db and try this
 ```
+sqlite3 ex2.db < ex2.sql
+Sankets-Mac-mini:basics sanket$ sqlite ex2.db
 sqlite3 ex2.db
 SQLite version 3.8.10.2 2015-05-20 18:17:19
 Enter ".help" for usage hints.
-sqlite> select * from person
-   ...>
-   ...> ;
+sqlite> select * from person;   
 0|E.|Codd|37
 ```

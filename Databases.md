@@ -169,5 +169,10 @@ Beware of nuances with data types. For example. this is what sqlite uses:
 * Outer
 
 ###Joins examples
-
+> Grey cells @ work
 More details here http://www.codeproject.com/Articles/33052/Visual-Representation-of-SQL-Joins
+
+##Database normalization
+
+##The Nosql bandwagon
+

@@ -174,6 +174,8 @@ More details here http://www.codeproject.com/Articles/33052/Visual-Representatio
 
 ##Database normalization
 
+##Database sharding
+
 ##The Nosql bandwagon
 Use caution before jumpin on this bandwagon
 https://andrewwhitehouse.wordpress.com/2010/04/24/nosql-is-it-time-to-ditch-your-relational-database/

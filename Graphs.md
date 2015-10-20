@@ -1,0 +1,1 @@
+http://www.electricmonk.nl/docs/dependency_resolving_algorithm/dependency_resolving_algorithm.html

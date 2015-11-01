@@ -16,6 +16,8 @@
 * [How to run external processes from Java](http://alvinalexander.com/java/java-exec-processbuilder-process-1)
 * [Greate jgit examples](https://github.com/centic9/jgit-cookbook)
 
+##Python
+* [Python internals](http://pgbovine.net/cpython-internals.htm)
 ##Learn By Doing
 * http://www.buildyourownlisp.com/contents
 

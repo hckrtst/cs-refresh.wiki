@@ -3,3 +3,6 @@
 
 # C & C++
 * http://en.cppreference.com/w/
+
+#Advice
+* http://playbook.samaltman.com/

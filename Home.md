@@ -19,6 +19,10 @@
 ##Python
 * [Python internals](http://pgbovine.net/cpython-internals.htm)
 
+##C
+* [Templating in C with CPP macros](http://blog.pkh.me/p/20-templating-in-c.html)
+* [Queues with C macros](http://fxr.watson.org/fxr/source/sys/queue.h)
+ 
 ##Learn By Doing
 * http://www.buildyourownlisp.com/contents
 

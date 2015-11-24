@@ -6,3 +6,6 @@
 
 #Advice
 * http://playbook.samaltman.com/
+
+#Linux
+* http://0pointer.de/blog/projects/systemd.html

@@ -22,6 +22,7 @@
 ##C
 * [Templating in C with CPP macros](http://blog.pkh.me/p/20-templating-in-c.html)
 * [Queues with C macros](http://fxr.watson.org/fxr/source/sys/queue.h)
+* {Definitive guide to Curses programming with C](http://invisible-island.net/ncurses/NCURSES-Programming-HOWTO.html)
  
 ##Learn By Doing
 * http://www.buildyourownlisp.com/contents

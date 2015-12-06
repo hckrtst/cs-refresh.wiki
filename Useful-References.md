@@ -9,6 +9,7 @@
 
 #Linux
 * http://0pointer.de/blog/projects/systemd.html
+* http://pkgs.fedoraproject.org/cgit/xorg-x11-server.git/commit/?h=f22&id=943ff7334233f04fc2311945822cac537673a493
 
 #Networking
 * http://www.moserware.com/2009/06/first-few-milliseconds-of-https.html

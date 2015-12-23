@@ -13,3 +13,4 @@
 
 #Networking
 * http://www.moserware.com/2009/06/first-few-milliseconds-of-https.html
+* https://blogs.oracle.com/ksplice/entry/hijacking_http_traffic_on_your

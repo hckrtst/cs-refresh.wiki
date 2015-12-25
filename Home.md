@@ -19,6 +19,8 @@
 
 ##Python
 * [Python internals](http://pgbovine.net/cpython-internals.htm)
+* http://www.laurentluce.com/posts/python-integer-objects-implementation/
+
 
 ##C
 * [Templating in C with CPP macros](http://blog.pkh.me/p/20-templating-in-c.html)
@@ -45,3 +47,4 @@
 
 ##Lua
 * [Scritable OS's with Lua](https://www.netbsd.org/gallery/presentations/lneto/dls14.pdf)
+* [The implementation of Lua 5](http://www.lua.org/doc/jucs05.pdf)

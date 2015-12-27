@@ -15,3 +15,6 @@
 * http://www.moserware.com/2009/06/first-few-milliseconds-of-https.html
 * https://blogs.oracle.com/ksplice/entry/hijacking_http_traffic_on_your
 * [Build a finger service with Twisted](http://twistedmatrix.com/documents/current/core/howto/tutorial/index.html)
+
+#Project Euler Solns
+* https://zach.se/project-euler-solutions/

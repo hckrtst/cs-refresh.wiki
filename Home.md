@@ -34,6 +34,7 @@
 
 ##Best practices
 * [Android design patterns](http://www.androiddesignpatterns.com/)
+* [Supercharging developers](http://www.jeffknupp.com/blog/2013/11/15/supercharge-your-python-developers/)
 
 ##Awesome projects to hack on
 * [i3 window manager](http://i3wm.org/docs/hacking-howto.html)

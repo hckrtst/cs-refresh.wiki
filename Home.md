@@ -22,7 +22,7 @@
 * http://www.laurentluce.com/posts/python-integer-objects-implementation/
 * [Hitchhiker's guide to Python](http://docs.python-guide.org/en/latest/)
 * [Writing Idiomatic Python](http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html)
-* [PEP 0333 -- Python Web Server Gateway Interface v1.0](https://www.python.org/dev/peps/pep-0333/)
+* [PEP 3333 -- Python Web Server Gateway Interface for Python 3](https://www.python.org/dev/peps/pep-3333/)
 
 
 ##C

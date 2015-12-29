@@ -20,6 +20,7 @@
 ##Python
 * [Python internals](http://pgbovine.net/cpython-internals.htm)
 * http://www.laurentluce.com/posts/python-integer-objects-implementation/
+* [Hitchhiker's guide to Python](http://docs.python-guide.org/en/latest/)
 
 
 ##C

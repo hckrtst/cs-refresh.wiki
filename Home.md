@@ -50,6 +50,7 @@
 * https://learnpython.wordpress.com/2012/05/27/how-not-to-get-a-python-job-a-rant/
 * https://medium.com/@rodkey/deploying-a-flask-application-on-aws-a72daba6bb80
 * http://pgbovine.net/programming-interview-tips.htm
+* http://pgbovine.net/c-programming-tips.htm
 
 ##Lua
 * [Scritable OS's with Lua](https://www.netbsd.org/gallery/presentations/lneto/dls14.pdf)

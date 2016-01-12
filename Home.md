@@ -55,3 +55,6 @@
 ##Lua
 * [Scritable OS's with Lua](https://www.netbsd.org/gallery/presentations/lneto/dls14.pdf)
 * [The implementation of Lua 5](http://www.lua.org/doc/jucs05.pdf)
+
+##Android
+* [How SMP works](http://developer.android.com/training/articles/smp.html)

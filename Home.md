@@ -58,3 +58,6 @@
 
 ##Android
 * [How SMP works](http://developer.android.com/training/articles/smp.html)
+
+##Javascript
+* https://www.codeschool.com/paths/javascript

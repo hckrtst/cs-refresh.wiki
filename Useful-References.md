@@ -4,8 +4,9 @@
 # C & C++
 * http://en.cppreference.com/w/
 
-#Advice
+# For wannabe entrepreneurs
 * http://playbook.samaltman.com/
+* http://autopsy.io/
 
 #Linux
 * http://0pointer.de/blog/projects/systemd.html

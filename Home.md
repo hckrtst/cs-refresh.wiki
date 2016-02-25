@@ -61,5 +61,6 @@
 ##Android
 * [How SMP works](http://developer.android.com/training/articles/smp.html)
 * http://www.grokkingandroid.com
+
 ##Javascript
 * https://www.codeschool.com/paths/javascript

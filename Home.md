@@ -14,6 +14,7 @@
 * [Bit twiddling tricks](http://graphics.stanford.edu/~seander/bithacks.html)
 * [UX for the rest of us](https://www.reddit.com/r/userexperience/comments/2pvbvi/how_about_making_a_sidebar_post_for_those_looking/cn0s6jy)
 * [RosettaCode](https://rosettacode.org/wiki/Rosetta_Code)
+* [Spotify puzzles](https://labs.spotify.com/puzzles/)
 
 ##Java
 * [Difference between Comparator and Comparable](http://www.codeproject.com/Articles/566609/Difference-between-Comparator-and-Comparable-in-Ja)

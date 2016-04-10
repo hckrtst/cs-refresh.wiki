@@ -56,6 +56,7 @@
 * https://medium.com/@rodkey/deploying-a-flask-application-on-aws-a72daba6bb80
 * http://pgbovine.net/programming-interview-tips.htm
 * http://pgbovine.net/c-programming-tips.htm
+* http://thecodist.com/article/your_progress_as_a_programmer_is_all_up_to_you
 
 ##Lua
 * [Scritable OS's with Lua](https://www.netbsd.org/gallery/presentations/lneto/dls14.pdf)
